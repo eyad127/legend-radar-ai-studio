@@ -1,0 +1,9 @@
+{
+  "name": "legend-radar-google-ai-studio-import",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Import wrapper for the Legend Radar project restoration bundle",
+  "scripts": {
+    "restore": "cat project-bundle.part1.txt project-bundle.part2.txt > legend-radar-project-bundle.txt"
+  }
+}
